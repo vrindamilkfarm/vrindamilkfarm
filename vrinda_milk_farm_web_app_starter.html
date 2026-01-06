@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VRINDA MILK FARM – Admin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-green-50 to-green-100 min-h-screen">
+
+<!-- HEADER -->
+<header class="bg-white/90 backdrop-blur shadow flex items-center justify-between px-6 py-4">
+  <div class="flex items-center gap-3">
+    <img src="logo.png" alt="VRINDA" class="h-12 w-12 rounded-full" />
+    <div>
+      <h1 class="text-2xl font-bold text-green-700">VRINDA MILK FARM</h1>
+      <p class="text-xs text-gray-600">Proudly made in Bihar for Bihar</p>
+    </div>
+  </div>
+  <div class="flex gap-2">
+    <span class="px-4 py-2 rounded-full bg-green-100 text-green-700 text-sm">Admin Panel</span>
+  </div>
+</header>
+
+<div class="flex">
+
+<!-- SIDEBAR -->
+<aside class="w-72 p-6 space-y-3">
+  <button class="menu">Dashboard</button>
+  <button class="menu">Retailers</button>
+  <button class="menu">V Squad</button>
+  <button class="menu">V Petchers</button>
+  <button class="menu">Milk Collection</button>
+  <button class="menu">Products & Pricing</button>
+  <button class="menu">Orders</button>
+  <button class="menu">Payments</button>
+  <button class="menu">Help & Support</button>
+  <button class="menu">Onboarding</button>
+</aside>
+
+<!-- MAIN -->
+<main class="flex-1 p-6">
+
+  <!-- STATS -->
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="card">Total Retailers<br><span class="stat">128</span></div>
+    <div class="card">Today Orders<br><span class="stat">56</span></div>
+    <div class="card">Milk Collected (L)<br><span class="stat">1240</span></div>
+    <div class="card">Pending Tasks<br><span class="stat">9</span></div>
+  </div>
+
+  <!-- TABLE -->
+  <div class="mt-8 bg-white rounded-3xl shadow p-6">
+    <h2 class="text-lg font-semibold mb-4">Recent Orders</h2>
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="text-left text-gray-500 border-b">
+          <th class="pb-2">Order ID</th>
+          <th>Retailer</th>
+          <th>Status</th>
+          <th>Assigned</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b">
+          <td>#ORD1021</td>
+          <td>V Pure Store</td>
+          <td class="text-green-600">Assigned</td>
+          <td>Petcher 3</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+</div>
+
+<footer class="text-center text-xs text-gray-500 py-4">
+  © VRINDA MILK FARM · helpvrindamilk@gmail.com
+</footer>
+
+<style>
+.menu{
+  width:100%;
+  padding:12px 18px;
+  border-radius:999px;
+  background:white;
+  box-shadow:0 4px 10px #00000010;
+  font-weight:600;
+  text-align:left;
+}
+.card{
+  background:white;
+  border-radius:28px;
+  padding:24px;
+  box-shadow:0 10px 25px #00000012;
+  font-weight:600;
+}
+.stat{
+  display:block;
+  font-size:28px;
+  margin-top:8px;
+  color:#15803d;
+}
+</style>
+
+</body>
+</html>
